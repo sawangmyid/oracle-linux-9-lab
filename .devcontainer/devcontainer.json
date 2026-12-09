@@ -1,0 +1,14 @@
+{
+  "name": "Lab Latihan Oracle Linux 9",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "peserta",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}

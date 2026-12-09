@@ -1,0 +1,15 @@
+=== PANDUAN LATIHAN ORACLE LINUX 9 ===
+1. Cek versi OS:
+   cat /etc/oracle-release
+
+2. Cek alamat IP & antarmuka jaringan:
+   ip a
+
+3. Latihan buat user baru & set password:
+   sudo useradd -m praktikan01
+   sudo passwd praktikan01
+
+4. Latihan buat file & cek permission:
+   echo "Halo Oracle Linux 9" > catatan.txt
+   chmod 640 catatan.txt
+   ls -la catatan.txt
